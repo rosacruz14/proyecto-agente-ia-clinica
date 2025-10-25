@@ -1,0 +1,8 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Archivos de configuración de IDE
+.vscode/ .idea/
+# Archivos de entorno con secretos
+.env ```
