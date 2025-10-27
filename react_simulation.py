@@ -7,7 +7,7 @@ import re
 load_dotenv()
 
 # Inicializa el cliente de OpenAI
-client = OpenAI(api_key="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")
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 def llm_call(prompt_history):
     """Función para hacer una llamada al LLM."""
